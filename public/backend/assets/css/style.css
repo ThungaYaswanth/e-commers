@@ -1,0 +1,213 @@
+  /* *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background:#f4f7fc;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+       
+
+        .sidebar{
+            width:260px;
+            height:100vh;
+            position:fixed;
+            background:#111827;
+            padding-top:20px;
+        }
+
+        .sidebar h2{
+            color:white;
+            text-align:center;
+            margin-bottom:30px;
+            font-weight:bold;
+        }
+
+        .sidebar a{
+            display:block;
+            color:#d1d5db;
+            padding:14px 25px;
+            text-decoration:none;
+            transition:0.3s;
+            font-size:16px;
+        }
+
+        .sidebar a:hover{
+            background:#2563eb;
+            color:white;
+            padding-left:35px;
+        }
+
+        .sidebar i{
+            margin-right:10px;
+        }
+         .www{
+            margin-left:150px;
+         }
+     
+
+        .main-content{
+            margin-left:150px;
+        }
+
+      
+
+        .top-navbar{
+            background:white;
+            padding:15px 30px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .profile{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+
+
+        .profile img{
+            width:40px;
+            height:40px;
+            border-radius:50%;
+        }
+
+        
+
+        .dashboard-cards{
+            padding:30px;
+        }
+
+        .card-box{
+            border:none;
+            border-radius:15px;
+            padding:25px;
+            color:white;
+            transition:0.3s;
+        }
+
+        .card-box:hover{
+            transform:translateY(-5px);
+        }
+
+        .bg-blue{
+            background:#2563eb;
+        }
+
+        .bg-green{
+            background:#16a34a;
+        }
+
+        .bg-orange{
+            background:#ea580c;
+        }
+
+        .bg-purple{
+            background:#7c3aed;
+        }
+
+      
+
+        .custom-card{
+            background:white;
+            border-radius:15px;
+            padding:25px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .form-control{
+            border-radius:10px;
+            padding:12px;
+        }
+
+        .btn-custom{
+            background:#2563eb;
+            color:white;
+            border:none;
+            padding:10px 25px;
+            border-radius:10px;
+        }
+
+        .btn-custom:hover{
+            background:#1d4ed8;
+        }
+
+       
+
+        table{
+            border-radius:10px;
+            overflow:hidden;
+        }
+
+        .table thead{
+            background:#111827;
+            color:white;
+        }
+
+      
+
+        footer{
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+            background:white;
+            font-weight:bold;
+            color:#555;
+        }
+        .yy{
+            width: 80%;
+        } */
+         
+        
+        body{
+            background:#f4f6f9;
+        }
+
+        .sidebar{
+            width:260px;
+            min-height:100vh;
+            background:#0d1b2a;
+            position:fixed;
+            left:0;
+            top:0;
+        }
+
+        .sidebar a{
+            color:#fff;
+            text-decoration:none;
+            display:block;
+            padding:15px 25px;
+            font-size:18px;
+        }
+
+        .sidebar a:hover{
+            background:#1b263b;
+        }
+
+        .main-content{
+            margin-left:260px;
+        }
+
+        .header{
+            height:80px;
+            background:#fff;
+            box-shadow:0 2px 5px rgba(0,0,0,.1);
+        }
+
+        .footer{
+            background:#fff;
+            padding:20px;
+            text-align:center;
+            margin-top:30px;
+            box-shadow:0 -2px 5px rgba(0,0,0,.1);
+        }
+
+        .content-area{
+            padding:30px;
+        }
+    
